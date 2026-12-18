@@ -1,0 +1,36 @@
+{
+  "protocol": "gs_v2_geqdsk_validation/1",
+  "script": "scripts/validate_geqdsk.py",
+  "geqdsk": "data/GEQDSK/KSTAR_g029915.07404",
+  "geqdsk_sha256": "00dd2a0fa9998fa8a6f99b7859206fbb6e991ef0ee54e9014cb42807b573070a",
+  "tag": "KSTAR_g029915.07404",
+  "shape_fit": "least-squares symmetric Miller (R0, Z0, a, kappa, delta) to the boundary points; extremal-point definition reported as alternative",
+  "profile_inputs": {
+    "fit": "double-power least-squares fit of the file's A_p(x), A_F(x) within alpha in [1,4], beta in [0.5,3]; f_p from the file's own current split",
+    "best_id": "Nelder-Mead over (alpha_p, alpha_f, beta_p, beta_f, f_p) in the ID box minimizing the masked rel-L2 of the 65^2 solve vs the file's psi (oracle projection)"
+  },
+  "solver_grid": 129,
+  "operator_grid": 33,
+  "box_pad": 1.35,
+  "arms": {
+    "20k": "",
+    "1k_ITER": "_src-anchor-ITER",
+    "1k_random": "_src-id_random-1000",
+    "50k": "_n50k",
+    "100k": "_n100k"
+  },
+  "archs": [
+    "FNO",
+    "WNO_DWT",
+    "POD_MLP",
+    "NOMAD",
+    "MIONet"
+  ],
+  "seeds": [
+    0,
+    1,
+    42
+  ],
+  "training": "none (zero-shot evaluation of stored pretrain.pt checkpoints)",
+  "note": "third G-EQDSK file (EFIT reconstruction of KSTAR shot 29915 at 7404 ms, 129x129), received 2026-12-04 after KSTAR approval; same protocol and script as the ITER and DIII-D runs"
+}

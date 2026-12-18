@@ -1,0 +1,7 @@
+# Q6 (owner, 2026-10-09): P1 for the coordinate models with hard boundary enforcement (--symmetry bc_mask).
+p1bc_MIONet_seed0 MIONet_seed0_p1bc_sym-bc_mask --out_tag p1bc --arch MIONet --seed 0 --symmetry bc_mask --preflight $P1 $LR_MIONet
+p1bc_NOMAD_seed0 NOMAD_seed0_p1bc_sym-bc_mask --out_tag p1bc --arch NOMAD --seed 0 --symmetry bc_mask --preflight $P1 $LR_NOMAD
+p1bc_MIONet_seed1 MIONet_seed1_p1bc_sym-bc_mask --out_tag p1bc --arch MIONet --seed 1 --symmetry bc_mask --preflight $P1 $LR_MIONet
+p1bc_NOMAD_seed1 NOMAD_seed1_p1bc_sym-bc_mask --out_tag p1bc --arch NOMAD --seed 1 --symmetry bc_mask --preflight $P1 $LR_NOMAD
+p1bc_MIONet_seed42 MIONet_seed42_p1bc_sym-bc_mask --out_tag p1bc --arch MIONet --seed 42 --symmetry bc_mask --preflight $P1 $LR_MIONet
+p1bc_NOMAD_seed42 NOMAD_seed42_p1bc_sym-bc_mask --out_tag p1bc --arch NOMAD --seed 42 --symmetry bc_mask --preflight $P1 $LR_NOMAD

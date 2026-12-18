@@ -1,0 +1,2 @@
+arch,total_params,head_params,partial_params,source_train_wall_s,xfer_wall_s_N10,xfer_wall_s_N1000,full_ft_wall_s_N1000
+MIONet,249728,82560,165120,362,30.0,167.6,245.5

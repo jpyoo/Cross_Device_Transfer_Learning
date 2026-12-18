@@ -1,0 +1,37 @@
+{
+  "git_sha": "7c2ae049b58ddacf5f45a00a772582d3ba1db2c7",
+  "S": 129,
+  "NPSI": 64,
+  "N_NONLINEAR": 1200,
+  "N_TEST": 200,
+  "N_LINEAR_REF": 200,
+  "A_RANGE": [
+    -0.2,
+    1.0
+  ],
+  "AMP_RANGE": [
+    -1.0,
+    1.0
+  ],
+  "ALPHA_RANGE": [
+    0.5,
+    3.0
+  ],
+  "BETA_RANGE": [
+    0.5,
+    4.0
+  ],
+  "REL_RESIDUAL_REJECT": 0.0001,
+  "SAMPLE_SEED": 0,
+  "SPLIT_SEED": 100,
+  "devices": [
+    "DIII_D_0",
+    "DIII_D_1",
+    "DIII_D_ITER_Like_0",
+    "ITER",
+    "ITER_reactor",
+    "KSTAR",
+    "NSTX",
+    "Spheromak"
+  ]
+}

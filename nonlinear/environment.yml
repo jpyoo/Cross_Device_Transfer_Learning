@@ -1,0 +1,9 @@
+# Tested: Python 3.11, PyTorch 2.13 + CUDA 12.6, single RTX 3060 (12 GB).
+# Install the torch build matching your CUDA from https://pytorch.org if the default differs.
+name: gs-operator
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

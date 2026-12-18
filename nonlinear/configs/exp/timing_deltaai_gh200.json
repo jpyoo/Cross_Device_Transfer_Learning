@@ -1,0 +1,13 @@
+{
+  "purpose": "Inference and solver cost of the nonlinear (gs_v2) study measured on a DeltaAI GH200 quarter node, replacing the RTX PRO 4000 Blackwell timings in the manuscript's cost table",
+  "script": "Solovev/timing_gs_v2.py",
+  "sbatch": "remote/deltaai_timing_gs_v2.sbatch",
+  "system": "DeltaAI", "partition": "ghx4", "account": "bhqp-dtai-gh",
+  "resources": {"nodes": 1, "gpus_per_node": 1, "cpus_per_task": 16, "mem": "32g", "time": "00:40:00"},
+  "environment": "module python/miniforge3_pytorch (python 3.12.9, torch 2.10.0+cu129) inside venv /u/jpyoo/venvs/gs (--system-site-packages) + torch_geometric 2.8.1",
+  "inference": {"archs": ["FNO", "WNO_DWT", "POD_MLP", "NOMAD", "MIONet"], "checkpoints": "checkpoints/gs_v2/<arch>_seed0/pretrain.pt (P1, 20k pretraining)",
+                "data": "data/gs_v2/id_test.h5 (2000 equilibria, 33x33 subsample)", "batches": [1, 32, 256], "repeats": 5, "precision": "float32", "timing": "model forward only, inputs on the GPU, CUDA-synchronized, median pass"},
+  "solver": {"code": "Solovev/gs_solver_v2.py (GSOperator + constrained Picard solve)", "grids": [129, 33], "tols": [1e-11, 1e-6], "n": 20, "n_extra_tol1e-11": 100, "threads": 1},
+  "outputs": ["results/raw/timing/timing_gs_v2_deltaai_gh200.json", "results/raw/timing/solver_gs_v2_deltaai_grace_n100.json"],
+  "training": "none (zero-shot timing of stored checkpoints)"
+}

@@ -1,0 +1,9 @@
+{
+  "base_config_hash": "sha256:4d1af32dae13c3f69a99c28484444ab788df3db6ef981695135b6a2fd8e110b1",
+  "chunk": 50,
+  "n": 100000,
+  "prefix_reference": "data/gs_v2/id_train.h5",
+  "seed": 20261006,
+  "split": "id_train",
+  "split_index": 0
+}

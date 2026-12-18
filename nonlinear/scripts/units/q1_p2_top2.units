@@ -1,0 +1,25 @@
+# Q1 (owner, 2026-10-09): P2 for WNO_DWT and FNO (plus MIONet, done).
+p2b_WNO_DWT_n50k_seed0 WNO_DWT_seed0_n50k --arch WNO_DWT --seed 0 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_WNO_DWT_n100k_seed0 WNO_DWT_seed0_n100k --arch WNO_DWT --seed 0 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_iter_seed0 WNO_DWT_seed0_src-anchor-ITER --arch WNO_DWT --seed 0 --pretrain_source anchor:ITER --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_rand1k_seed0 WNO_DWT_seed0_src-id_random-1000 --arch WNO_DWT --seed 0 --pretrain_source id_random:1000 --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_FNO_n50k_seed0 FNO_seed0_n50k --arch FNO --seed 0 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_FNO --device cuda
+p2b_FNO_n100k_seed0 FNO_seed0_n100k --arch FNO --seed 0 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_iter_seed0 FNO_seed0_src-anchor-ITER --arch FNO --seed 0 --pretrain_source anchor:ITER --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_rand1k_seed0 FNO_seed0_src-id_random-1000 --arch FNO --seed 0 --pretrain_source id_random:1000 --preflight $P1 $LR_FNO --device cuda
+p2b_WNO_DWT_n50k_seed1 WNO_DWT_seed1_n50k --arch WNO_DWT --seed 1 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_WNO_DWT_n100k_seed1 WNO_DWT_seed1_n100k --arch WNO_DWT --seed 1 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_iter_seed1 WNO_DWT_seed1_src-anchor-ITER --arch WNO_DWT --seed 1 --pretrain_source anchor:ITER --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_rand1k_seed1 WNO_DWT_seed1_src-id_random-1000 --arch WNO_DWT --seed 1 --pretrain_source id_random:1000 --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_FNO_n50k_seed1 FNO_seed1_n50k --arch FNO --seed 1 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_FNO --device cuda
+p2b_FNO_n100k_seed1 FNO_seed1_n100k --arch FNO --seed 1 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_iter_seed1 FNO_seed1_src-anchor-ITER --arch FNO --seed 1 --pretrain_source anchor:ITER --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_rand1k_seed1 FNO_seed1_src-id_random-1000 --arch FNO --seed 1 --pretrain_source id_random:1000 --preflight $P1 $LR_FNO --device cuda
+p2b_WNO_DWT_n50k_seed42 WNO_DWT_seed42_n50k --arch WNO_DWT --seed 42 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_WNO_DWT_n100k_seed42 WNO_DWT_seed42_n100k --arch WNO_DWT --seed 42 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_iter_seed42 WNO_DWT_seed42_src-anchor-ITER --arch WNO_DWT --seed 42 --pretrain_source anchor:ITER --preflight $P1 $LR_WNO_DWT --device cuda
+p2a_WNO_DWT_rand1k_seed42 WNO_DWT_seed42_src-id_random-1000 --arch WNO_DWT --seed 42 --pretrain_source id_random:1000 --preflight $P1 $LR_WNO_DWT --device cuda
+p2b_FNO_n50k_seed42 FNO_seed42_n50k --arch FNO --seed 42 --id_train data/gs_v2_id100k/id_train.h5 --n_train 50000 --out_tag n50k --preflight $P1 $LR_FNO --device cuda
+p2b_FNO_n100k_seed42 FNO_seed42_n100k --arch FNO --seed 42 --id_train data/gs_v2_id100k/id_train.h5 --n_train 100000 --out_tag n100k --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_iter_seed42 FNO_seed42_src-anchor-ITER --arch FNO --seed 42 --pretrain_source anchor:ITER --preflight $P1 $LR_FNO --device cuda
+p2a_FNO_rand1k_seed42 FNO_seed42_src-id_random-1000 --arch FNO --seed 42 --pretrain_source id_random:1000 --preflight $P1 $LR_FNO --device cuda

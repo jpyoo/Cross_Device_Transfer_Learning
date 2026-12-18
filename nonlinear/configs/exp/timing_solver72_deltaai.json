@@ -1,0 +1,13 @@
+{
+  "name": "timing-gs-v2-solver-72cores-deltaai",
+  "purpose": "Throughput of the gs_v2 Picard solver on the 72 Grace cores of a GH200 quarter node (DeltaAI), the core count of the parallel analytic Solov'ev baseline, for Table 2(b) of the manuscript.",
+  "script": "Solovev/timing_gs_v2.py",
+  "args": ["--skip_inference", "--skip_cost", "--skip_solver", "--solver_workers", "72", "--solver_repeats", "5",
+           "--n_solver", "2000", "--solver_grids", "129", "33", "--solver_tols", "1e-11",
+           "--out", "results/raw/timing/solver_gs_v2_deltaai_grace_72cores.json"],
+  "data": "data/gs_v2/id_test.h5 (first 2000 equilibria)",
+  "sbatch": "remote/deltaai_solver72_gs_v2.sbatch",
+  "slurm": {"account": "bhqp-dtai-gh", "partition": "ghx4-interactive", "cpus_per_task": 72, "gpus_per_node": 1, "mem": "100g", "time": "00:30:00"},
+  "env": {"OMP_NUM_THREADS": 1, "python": "/u/jpyoo/venvs/gs/bin/python", "module": "python/miniforge3_pytorch"},
+  "metric": "ms per equilibrium = median over 5 passes of (wall time of 2000 solves over 72 worker processes) / 2000, at 129^2 and 33^2, tol 1e-11"
+}

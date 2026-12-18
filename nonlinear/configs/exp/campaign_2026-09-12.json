@@ -1,0 +1,32 @@
+{
+  "batch": 32,
+  "data_split_seed": 100,
+  "driver": "Solovev/campaign_core.py (+ campaign_resolution.py / campaign_symmetry.py)",
+  "grid": {
+    "dR": 0.0658125,
+    "s": 33
+  },
+  "model_seeds": [
+    50,
+    51,
+    52
+  ],
+  "note": "Backfilled 2026-10-07 from the raw JSONs; no config file existed at launch.",
+  "subsample": 4,
+  "train_hp": {
+    "epochs": 150,
+    "gamma": 0.5,
+    "lr": 0.001,
+    "patience": 50,
+    "step": 10,
+    "wd": 1e-05
+  },
+  "xfer_hp": {
+    "epochs": 100,
+    "gamma": 0.5,
+    "lr": 0.01,
+    "patience": 50,
+    "step": 10,
+    "wd": 1e-06
+  }
+}

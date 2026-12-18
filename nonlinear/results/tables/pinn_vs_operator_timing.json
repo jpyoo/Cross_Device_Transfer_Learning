@@ -1,0 +1,35 @@
+{
+  "pinn": {
+    "pinn_scratch": {
+      "time_to_best_s": 3.581394672393799,
+      "best_rel_l2": 0.9400274081878128,
+      "diverged_at_s": 5.430331707000732
+    },
+    "pinn_source_pretrain": {
+      "time_to_best_s": 0.16536474227905273,
+      "best_rel_l2": 0.97535216374395,
+      "diverged_at_s": null
+    },
+    "pinn_warmstart_transfer": {
+      "time_to_best_s": 2.9892919063568115,
+      "best_rel_l2": 0.9464408630840944,
+      "diverged_at_s": null
+    }
+  },
+  "operator": {
+    "fno_source_pretrain": {
+      "time_s": 16.53647518157959,
+      "nstx_rel_l2_pct": 55.290040373802185
+    },
+    "fno_zeroshot": {
+      "forward_pass_total_s": 0.010687112808227539,
+      "ms_per_instance": 0.21374225616455078,
+      "n_test_instances": 50,
+      "kstar_rel_l2_pct": 3262.7750396728516
+    },
+    "fno_finetune_n10": {
+      "time_s": 1.3961365222930908,
+      "kstar_rel_l2_pct": 83.94849002361298
+    }
+  }
+}

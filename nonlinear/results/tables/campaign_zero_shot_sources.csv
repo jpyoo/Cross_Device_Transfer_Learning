@@ -1,0 +1,4 @@
+arch,target,n_seeds,best_source,best_rel_l2,mean_over_sources,best_rel_l2_pct,mean_over_sources_pct
+MIONet,DIII_D_ITER_Like_0,3,"DIII_D_1,ITER,NSTX",0.9922555883725485,0.9990457375844319,99.23,99.9
+MIONet,KSTAR,3,"DIII_D_0,ITER_reactor",0.9818141460418701,0.996407453219096,98.18,99.64
+MIONet,Spheromak,3,"ITER,NSTX",0.9989610314369202,1.0000364542007447,99.9,100.0

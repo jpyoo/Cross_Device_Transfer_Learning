@@ -1,0 +1,59 @@
+{
+  "_comment": "Diagnostic ablation (not a protocol change): default config with adapt lr = 1e-4 instead of 1e-2, budgets N = 10/100 only. Tests whether few-shot adaptation falling below zero-shot (MIONet/NOMAD seed 0, docs/worklog/2026-10-08.md) is caused by the adapt lr.",
+  "arch": "FNO",
+  "seed": 0,
+  "data_dir": "data/gs_v2",
+  "id_train": "data/gs_v2/id_train.h5",
+  "n_train": 20000,
+  "subsample": 4,
+  "targets": [
+    "interp",
+    "neg_delta",
+    "low_aspect",
+    "high_kappa",
+    "high_delta",
+    "fp_shift"
+  ],
+  "draws": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "budgets": [
+    10,
+    100
+  ],
+  "strategies": [
+    "scratch",
+    "head_only",
+    "partial_backbone",
+    "full_finetune"
+  ],
+  "epochs_pretrain": 150,
+  "epochs_adapt": 100,
+  "batch": 32,
+  "pretrain_hp": {
+    "lr": 0.001,
+    "wd": 1e-05,
+    "step": 10,
+    "gamma": 0.5
+  },
+  "adapt_hp": {
+    "lr": 0.0001,
+    "wd": 1e-06,
+    "step": 10,
+    "gamma": 0.5
+  },
+  "eval_every": 10,
+  "ckpt_every": 5,
+  "device": "auto",
+  "out_tag": "adaptlr1e-4",
+  "out_dir": "results/raw/gs_v2",
+  "ckpt_dir": "checkpoints/gs_v2",
+  "max_eval": null,
+  "no_physics": false,
+  "preflight": false,
+  "smoke": false
+}

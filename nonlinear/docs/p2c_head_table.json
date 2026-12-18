@@ -1,0 +1,172 @@
+{
+ "rule": "nearest ID5 anchor to the centroid of the target's adaptation pool in (epsilon, kappa, delta) / ID-box width",
+ "id5": [
+  "DIII_D_0",
+  "DIII_D_1",
+  "DIII_D_ITER_Like_0",
+  "ITER",
+  "ITER_reactor"
+ ],
+ "id_box_width": {
+  "epsilon": 0.25,
+  "kappa": 1.0,
+  "delta": 0.55
+ },
+ "made": "2026-10-10 19:06",
+ "code_git": "1ad78ac",
+ "table": {
+  "interp": {
+   "head": "DIII_D_1",
+   "head_index": 1,
+   "centroid": {
+    "epsilon": 0.3750333016991727,
+    "kappa": 1.4997482967726141,
+    "delta": 0.27486811662903055
+   },
+   "distances": {
+    "DIII_D_0": 0.282425,
+    "DIII_D_1": 0.185281,
+    "DIII_D_ITER_Like_0": 0.493817,
+    "ITER": 0.314018,
+    "ITER_reactor": 0.536543
+   },
+   "centroid_from": "interp_adapt.h5 (all pool rows)"
+  },
+  "neg_delta": {
+   "head": "DIII_D_ITER_Like_0",
+   "head_index": 2,
+   "centroid": {
+    "epsilon": 0.3750097037914209,
+    "kappa": 1.4992051471464336,
+    "delta": -0.3253226572355628
+   },
+   "distances": {
+    "DIII_D_0": 1.369496,
+    "DIII_D_1": 1.251472,
+    "DIII_D_ITER_Like_0": 0.813045,
+    "ITER": 1.228168,
+    "ITER_reactor": 1.1161
+   },
+   "centroid_from": "neg_delta_adapt.h5 (all pool rows)"
+  },
+  "low_aspect": {
+   "head": "ITER_reactor",
+   "head_index": 4,
+   "centroid": {
+    "epsilon": 0.6499177433605492,
+    "kappa": 1.5003940705332905,
+    "delta": 0.2751330249411613
+   },
+   "distances": {
+    "DIII_D_0": 1.153809,
+    "DIII_D_1": 1.133498,
+    "DIII_D_ITER_Like_0": 1.285589,
+    "ITER": 1.338404,
+    "ITER_reactor": 1.012829
+   },
+   "centroid_from": "low_aspect_adapt.h5 (all pool rows)"
+  },
+  "high_kappa": {
+   "head": "ITER_reactor",
+   "head_index": 4,
+   "centroid": {
+    "epsilon": 0.3750633075747639,
+    "kappa": 2.4489904110981153,
+    "delta": 0.2748373240567185
+   },
+   "distances": {
+    "DIII_D_0": 0.940473,
+    "DIII_D_1": 0.865851,
+    "DIII_D_ITER_Like_0": 1.332256,
+    "ITER": 0.78712,
+    "ITER_reactor": 0.526427
+   },
+   "centroid_from": "high_kappa_adapt.h5 (all pool rows)"
+  },
+  "high_delta": {
+   "head": "DIII_D_0",
+   "head_index": 0,
+   "centroid": {
+    "epsilon": 0.3749915367105976,
+    "kappa": 1.499718798588589,
+    "delta": 0.6749727859023212
+   },
+   "distances": {
+    "DIII_D_0": 0.453588,
+    "DIII_D_1": 0.579887,
+    "DIII_D_ITER_Like_0": 1.13512,
+    "ITER": 0.694195,
+    "ITER_reactor": 0.98636
+   },
+   "centroid_from": "high_delta_adapt.h5 (all pool rows)"
+  },
+  "fp_shift": {
+   "head": "DIII_D_1",
+   "head_index": 1,
+   "centroid": {
+    "epsilon": 0.3705855546917766,
+    "kappa": 1.4973380908280611,
+    "delta": 0.2775990901089646
+   },
+   "distances": {
+    "DIII_D_0": 0.277327,
+    "DIII_D_1": 0.181439,
+    "DIII_D_ITER_Like_0": 0.492848,
+    "ITER": 0.301814,
+    "ITER_reactor": 0.547007
+   },
+   "centroid_from": "fp_shift_adapt.h5 (all pool rows)"
+  },
+  "anchor:KSTAR": {
+   "head": "DIII_D_0",
+   "head_index": 0,
+   "centroid": {
+    "epsilon": 0.250642829184523,
+    "kappa": 1.81202744,
+    "delta": 0.76286881
+   },
+   "distances": {
+    "DIII_D_0": 0.81805,
+    "DIII_D_1": 0.899712,
+    "DIII_D_ITER_Like_0": 1.456735,
+    "ITER": 0.841986,
+    "ITER_reactor": 1.234151
+   },
+   "centroid_from": "anchors.h5 train rows of the device (constant shape)"
+  },
+  "anchor:NSTX": {
+   "head": "ITER_reactor",
+   "head_index": 4,
+   "centroid": {
+    "epsilon": 0.78,
+    "kappa": 2.0,
+    "delta": 0.35
+   },
+   "distances": {
+    "DIII_D_0": 1.705662,
+    "DIII_D_1": 1.687666,
+    "DIII_D_ITER_Like_0": 1.964412,
+    "ITER": 1.864651,
+    "ITER_reactor": 1.426998
+   },
+   "centroid_from": "anchors.h5 train rows of the device (constant shape)"
+  },
+  "anchor:Spheromak": {
+   "head": "ITER_reactor",
+   "head_index": 4,
+   "centroid": {
+    "epsilon": 0.95,
+    "kappa": 1.0,
+    "delta": 0.2
+   },
+   "distances": {
+    "DIII_D_0": 2.419353,
+    "DIII_D_1": 2.412402,
+    "DIII_D_ITER_Like_0": 2.40622,
+    "ITER": 2.626075,
+    "ITER_reactor": 2.30483
+   },
+   "centroid_from": "anchors.h5 train rows of the device (constant shape)"
+  }
+ }
+}

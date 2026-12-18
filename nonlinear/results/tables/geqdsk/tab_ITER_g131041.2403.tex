@@ -1,0 +1,22 @@
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{Representation floor}} & \textbf{Total error} & \multicolumn{5}{c}{\textbf{Operator error}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-5}\cmidrule(lr){6-10}
+\textbf{Equilibrium} & \textbf{Pretraining set} & Boundary & Profiles & Five models & WNO & FNO & POD-MLP & NOMAD & MIONet \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{Profile-fit inputs: double-power fit of the file's profiles with the file's $f_p$}} \\[1pt]
+\multicolumn{10}{@{}l}{\emph{ITER reference scenario: $f_p = 1.47$, outside the training range}} \\[1pt]
+\multirow{5}{*}{\textbf{ITER}} & 100{,}000 random shapes & 4.07 & 6.19 & 5.2--6.3 & \textbf{2.00} & 3.37 & 2.00 & \textbf{3.28} & 4.85 \\
+ & 50{,}000 random shapes &  &  & 5.5--6.3 & 2.47 & \textbf{2.35} & \textbf{1.87} & 3.60 & 5.63 \\
+ & 20{,}000 random shapes &  &  & 5.5--6.3 & 2.79 & 2.84 & 1.97 & 4.05 & \textbf{3.67} \\
+ & 1{,}000 random shapes &  &  & 5.3--10.3 & 9.85 & 4.42 & 3.53 & 3.32 & 7.19 \\
+ & 1{,}000 ITER shapes only &  &  & 6.2--12.3 & 4.66 & 2.60 & 4.13 & 5.95 & 11.7 \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{Control inputs: ID-box projection (nearest in-range inputs, selected with the file)}} \\[1pt]
+\multirow{5}{*}{\textbf{ITER}} & 100{,}000 random shapes & 4.07 & 7.73 & 7.2--7.6 & \textbf{0.70} & \textbf{0.46} & \textbf{0.55} & 1.61 & \textbf{1.66} \\
+ & 50{,}000 random shapes &  &  & 7.3--7.6 & 0.71 & 0.50 & \textbf{0.55} & \textbf{1.38} & 1.89 \\
+ & 20{,}000 random shapes &  &  & 7.2--7.5 & 1.08 & 0.65 & 0.85 & 2.45 & 2.29 \\
+ & 1{,}000 random shapes &  &  & 6.6--8.9 & 3.47 & 2.36 & 2.35 & 4.63 & 5.69 \\
+ & 1{,}000 ITER shapes only &  &  & 9.3--20.1 & 12.0 & 4.22 & 4.37 & 10.4 & 18.2 \\
+\bottomrule
+\end{tabular}

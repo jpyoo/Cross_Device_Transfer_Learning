@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data are distributed separately (see DATA.md)
+data/**/*.h5
+data/**/*.npz
+*.mat
+# training outputs
+checkpoints/*
+!checkpoints/.gitkeep
+results/raw/gs_v2/*.json
+results/raw/gs_v2_resolution/*.json
+logs/
+archive/
+results/raw/gs_v2_q/*.json

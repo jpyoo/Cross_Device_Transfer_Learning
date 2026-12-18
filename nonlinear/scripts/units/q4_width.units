@@ -1,0 +1,17 @@
+# Q4 (owner, 2026-10-09): P3 capacity sweep = pretraining + zero-shot + the P1 adaptation protocol at N = 100, with the arch's frozen lr row (no re-tuning).
+# ~250k MIONet is the P1 run (width 128). POD_MLP r = 55 on 20k.
+p3w_MIONet_w56_seed0 MIONet_seed0_w56 --arch MIONet --seed 0 --width 56 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_MIONet_w256_seed0 MIONet_seed0_w256 --arch MIONet --seed 0 --width 256 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_POD_MLP_w120_seed0 POD_MLP_seed0_w120 --arch POD_MLP --seed 0 --width 120 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w280_seed0 POD_MLP_seed0_w280 --arch POD_MLP --seed 0 --width 280 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w560_seed0 POD_MLP_seed0_w560 --arch POD_MLP --seed 0 --width 560 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_MIONet_w56_seed1 MIONet_seed1_w56 --arch MIONet --seed 1 --width 56 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_MIONet_w256_seed1 MIONet_seed1_w256 --arch MIONet --seed 1 --width 256 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_POD_MLP_w120_seed1 POD_MLP_seed1_w120 --arch POD_MLP --seed 1 --width 120 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w280_seed1 POD_MLP_seed1_w280 --arch POD_MLP --seed 1 --width 280 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w560_seed1 POD_MLP_seed1_w560 --arch POD_MLP --seed 1 --width 560 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_MIONet_w56_seed42 MIONet_seed42_w56 --arch MIONet --seed 42 --width 56 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_MIONet_w256_seed42 MIONet_seed42_w256 --arch MIONet --seed 42 --width 256 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_MIONet --device cuda
+p3w_POD_MLP_w120_seed42 POD_MLP_seed42_w120 --arch POD_MLP --seed 42 --width 120 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w280_seed42 POD_MLP_seed42_w280 --arch POD_MLP --seed 42 --width 280 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda
+p3w_POD_MLP_w560_seed42 POD_MLP_seed42_w560 --arch POD_MLP --seed 42 --width 560 --preflight --budgets 100 --strategies scratch new_head head_only partial_backbone full_finetune $LR_POD_MLP --device cuda

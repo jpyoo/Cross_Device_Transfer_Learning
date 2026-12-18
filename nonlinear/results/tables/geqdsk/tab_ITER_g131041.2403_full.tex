@@ -1,0 +1,24 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Reference / pretraining set} & \textbf{WNO} & \textbf{FNO} & \textbf{POD-MLP} & \textbf{NOMAD} & \textbf{MIONet} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Solver on the fitted Miller boundary ($129^2$), error against the file}} \\
+Boundary floor: file profiles & \multicolumn{5}{c}{4.07} \\
+Profile family: double-power fit, $f_p = 1.47$ & \multicolumn{5}{c}{6.19} \\
+Profile family: ID-box projection & \multicolumn{5}{c}{7.73} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Operators, zero-shot, profile-fit inputs ($f_p = 1.47$; $33^2$): error against the file / against the solver with the same inputs}} \\
+100{,}000 random shapes & 5.94 / \textbf{2.00} & 6.33 / 3.37 & 6.12 / 2.00 & 5.67 / \textbf{3.28} & 5.20 / 4.85 \\
+50{,}000 random shapes & 6.26 / 2.47 & 5.54 / \textbf{2.35} & 5.91 / \textbf{1.87} & 5.73 / 3.60 & 5.66 / 5.63 \\
+20{,}000 random shapes & 6.33 / 2.79 & 5.47 / 2.84 & 6.07 / 1.97 & 5.91 / 4.05 & 5.47 / \textbf{3.67} \\
+1{,}000 random shapes & 10.3 / 9.85 & 5.58 / 4.42 & 6.11 / 3.53 & 5.27 / 3.32 & 7.90 / 7.19 \\
+1{,}000 ITER shapes only & 7.83 / 4.66 & 6.19 / 2.60 & 8.13 / 4.13 & 10.2 / 5.95 & 12.3 / 11.7 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Control: ID-box projection inputs ($33^2$): error against the file / against the solver with the same inputs}} \\
+100{,}000 random shapes & 7.46 / \textbf{0.70} & 7.58 / \textbf{0.46} & 7.54 / \textbf{0.55} & 7.43 / 1.61 & 7.21 / \textbf{1.66} \\
+50{,}000 random shapes & 7.51 / 0.71 & 7.55 / 0.50 & 7.53 / \textbf{0.55} & 7.30 / \textbf{1.38} & 7.27 / 1.89 \\
+20{,}000 random shapes & 7.36 / 1.08 & 7.49 / 0.65 & 7.41 / 0.85 & 7.31 / 2.45 & 7.21 / 2.29 \\
+1{,}000 random shapes & 6.56 / 3.47 & 7.02 / 2.36 & 7.13 / 2.35 & 8.13 / 4.63 & 8.92 / 5.69 \\
+1{,}000 ITER shapes only & 15.4 / 12.0 & 9.78 / 4.22 & 9.26 / 4.37 & 14.2 / 10.4 & 20.1 / 18.2 \\
+\bottomrule
+\end{tabular}
